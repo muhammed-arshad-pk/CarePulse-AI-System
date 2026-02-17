@@ -50,7 +50,7 @@ The system architecture combines:
 ---
 
 ## 📂 Data Access
-* **Project Dataset:** [**Download from Google Drive**](YOUR_GDRIVE_LINK_HERE)
+* **Project Dataset:** [**Download from Google Drive**](https://drive.google.com/drive/folders/1XnBjjpECE9COVeTZaLZBFJyk89DGW7m3?usp=sharing)
     * *Includes: Pixel-wise annotated chronic wound images, corresponding binary masks, and metadata correspondence tables.*
 
 ---
